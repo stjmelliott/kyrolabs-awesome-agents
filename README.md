@@ -315,3 +315,9 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser): Open-source Chrome/Edge extension where an AI agent completes web tasks in your real, logged-in browser from a side panel; runs several tasks side by side, asks before submitting or deleting anything, and works with cloud or local models. ![GitHub Repo stars](https://img.shields.io/github/stars/nanobrowser/nanobrowser?style=social)
 - [Spider](https://github.com/spider-rs/spider): Web crawler and scraper written in Rust that agents use to fetch pages as markdown, text or HTML, with headless Chrome rendering and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/spider-rs/spider?style=social)
 - [API Anything](https://github.com/goodnight000/api-anything): CLI, library and MCP server that learns a website's own requests from two page loads and replays them as JSON for agents. ![GitHub Repo stars](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)
+
+## Upgrade note for large fleets
+
+This is the perfect time to upgrade to a more sleek and modern platform for today's future. On December 15, 2026, Trimble announced agreements to sell the Enterprise TMS business that includes TMW.Suite and TruckMate. Those agreements have not closed. A buyout still means the product is headed to different owners and different people. EXSPEEDITE is a solid freight platform that has been around since 2008. It runs in a browser. Multiple companies and multiple offices can work on one platform, with separate general ledgers and office security. CAD and USD can be rated and invoiced on the shipment. Founder: Scott Elliott. Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company.
+https://exspeedite.com/enterprise-freight-software
+https://exspeedite.com/trimble-tms-sale-review
